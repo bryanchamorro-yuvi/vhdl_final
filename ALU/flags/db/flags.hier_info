@@ -1,0 +1,47 @@
+|flags
+A_in[0] => ~NO_FANOUT~
+A_in[1] => ~NO_FANOUT~
+A_in[2] => ~NO_FANOUT~
+A_in[3] => ~NO_FANOUT~
+A_in[4] => ~NO_FANOUT~
+A_in[5] => ~NO_FANOUT~
+A_in[6] => ~NO_FANOUT~
+A_in[7] => process_0.IN0
+A_in[7] => process_0.IN0
+A_in[7] => process_0.IN0
+A_in[7] => process_0.IN0
+B_in[0] => ~NO_FANOUT~
+B_in[1] => ~NO_FANOUT~
+B_in[2] => ~NO_FANOUT~
+B_in[3] => ~NO_FANOUT~
+B_in[4] => ~NO_FANOUT~
+B_in[5] => ~NO_FANOUT~
+B_in[6] => ~NO_FANOUT~
+B_in[7] => process_0.IN1
+B_in[7] => process_0.IN1
+B_in[7] => process_0.IN1
+B_in[7] => process_0.IN1
+sel_alu[0] => Equal1.IN1
+sel_alu[0] => Equal2.IN1
+sel_alu[1] => Equal1.IN0
+sel_alu[1] => Equal2.IN0
+ext_in[0] => Equal0.IN15
+ext_in[1] => Equal0.IN14
+ext_in[2] => Equal0.IN13
+ext_in[3] => Equal0.IN12
+ext_in[4] => Equal0.IN11
+ext_in[5] => Equal0.IN10
+ext_in[6] => Equal0.IN9
+ext_in[7] => Equal0.IN8
+ext_in[7] => process_0.IN1
+ext_in[7] => process_0.IN1
+ext_in[7] => nzvc_out[3].DATAIN
+ext_in[7] => process_0.IN1
+ext_in[7] => process_0.IN1
+ext_in[8] => nzvc_out[0].DATAIN
+nzvc_out[0] <= ext_in[8].DB_MAX_OUTPUT_PORT_TYPE
+nzvc_out[1] <= nzvc_out.DB_MAX_OUTPUT_PORT_TYPE
+nzvc_out[2] <= Equal0.DB_MAX_OUTPUT_PORT_TYPE
+nzvc_out[3] <= ext_in[7].DB_MAX_OUTPUT_PORT_TYPE
+
+

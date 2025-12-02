@@ -1,0 +1,81 @@
+m255
+K3
+13
+cModel Technology
+Z0 dE:\FINAL\ALU\test_alu\simulation\qsim
+vtest_alu
+Z1 !s100 bGGz0PfQ=JNJXo`5G[`=^2
+Z2 IMW5Qo=0[[zkcaC[TL:bZ92
+Z3 VbKOcjZ<@mW]olnc@nfX;<0
+Z4 dE:\FINAL\ALU\test_alu\simulation\qsim
+Z5 w1764633883
+Z6 8test_alu.vo
+Z7 Ftest_alu.vo
+L0 31
+Z8 OV;L;10.1d;51
+r1
+31
+Z9 !s90 -work|work|test_alu.vo|
+Z10 o-work work -O0
+!i10b 1
+!s85 0
+Z11 !s108 1764633884.021000
+Z12 !s107 test_alu.vo|
+!s101 -O0
+vtest_alu_vlg_check_tst
+!i10b 1
+!s100 UQkYC895i:Tza>JzE@YgT1
+IM8LV<Q=[<nkIa0RI0iKWB3
+Z13 V601eBn196nEbi]`Q2Ka891
+R4
+Z14 w1764633882
+Z15 8Waveform.vwf.vt
+Z16 FWaveform.vwf.vt
+L0 61
+R8
+r1
+!s85 0
+31
+Z17 !s108 1764633884.085000
+Z18 !s107 Waveform.vwf.vt|
+Z19 !s90 -work|work|Waveform.vwf.vt|
+!s101 -O0
+R10
+vtest_alu_vlg_sample_tst
+!i10b 1
+Z20 !s100 ^_YaG9m<W^meJXZZlX:K;1
+Z21 I?=enk0EWm9;bdM3Q=[k4e2
+Z22 VAf05=]Lin9:T>So4e9?LR3
+R4
+R14
+R15
+R16
+L0 29
+R8
+r1
+!s85 0
+31
+R17
+R18
+R19
+!s101 -O0
+R10
+vtest_alu_vlg_vec_tst
+!i10b 1
+Z23 !s100 :agAP^j4[8Q?fBDcW<YH_3
+Z24 Ia_TEiYNedhiBC^FD9Qi[H0
+Z25 Vi6GV`:<M?kZ;5ecU]L]0b3
+R4
+R14
+R15
+R16
+Z26 L0 745
+R8
+r1
+!s85 0
+31
+R17
+R18
+R19
+!s101 -O0
+R10

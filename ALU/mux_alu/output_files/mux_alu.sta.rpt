@@ -1,0 +1,771 @@
+TimeQuest Timing Analyzer report for mux_alu
+Mon Dec 01 18:39:34 2025
+Quartus II 64-Bit Version 13.1.0 Build 162 10/23/2013 SJ Web Edition
+
+
+---------------------
+; Table of Contents ;
+---------------------
+  1. Legal Notice
+  2. TimeQuest Timing Analyzer Summary
+  3. Parallel Compilation
+  4. Clocks
+  5. Slow 1200mV 85C Model Fmax Summary
+  6. Timing Closure Recommendations
+  7. Slow 1200mV 85C Model Setup Summary
+  8. Slow 1200mV 85C Model Hold Summary
+  9. Slow 1200mV 85C Model Recovery Summary
+ 10. Slow 1200mV 85C Model Removal Summary
+ 11. Slow 1200mV 85C Model Minimum Pulse Width Summary
+ 12. Propagation Delay
+ 13. Minimum Propagation Delay
+ 14. Slow 1200mV 85C Model Metastability Report
+ 15. Slow 1200mV 0C Model Fmax Summary
+ 16. Slow 1200mV 0C Model Setup Summary
+ 17. Slow 1200mV 0C Model Hold Summary
+ 18. Slow 1200mV 0C Model Recovery Summary
+ 19. Slow 1200mV 0C Model Removal Summary
+ 20. Slow 1200mV 0C Model Minimum Pulse Width Summary
+ 21. Propagation Delay
+ 22. Minimum Propagation Delay
+ 23. Slow 1200mV 0C Model Metastability Report
+ 24. Fast 1200mV 0C Model Setup Summary
+ 25. Fast 1200mV 0C Model Hold Summary
+ 26. Fast 1200mV 0C Model Recovery Summary
+ 27. Fast 1200mV 0C Model Removal Summary
+ 28. Fast 1200mV 0C Model Minimum Pulse Width Summary
+ 29. Propagation Delay
+ 30. Minimum Propagation Delay
+ 31. Fast 1200mV 0C Model Metastability Report
+ 32. Multicorner Timing Analysis Summary
+ 33. Propagation Delay
+ 34. Minimum Propagation Delay
+ 35. Board Trace Model Assignments
+ 36. Input Transition Times
+ 37. Slow Corner Signal Integrity Metrics
+ 38. Fast Corner Signal Integrity Metrics
+ 39. Clock Transfers
+ 40. Report TCCS
+ 41. Report RSKM
+ 42. Unconstrained Paths
+ 43. TimeQuest Timing Analyzer Messages
+
+
+
+----------------
+; Legal Notice ;
+----------------
+Copyright (C) 1991-2013 Altera Corporation
+Your use of Altera Corporation's design tools, logic functions 
+and other software and tools, and its AMPP partner logic 
+functions, and any output files from any of the foregoing 
+(including device programming or simulation files), and any 
+associated documentation or information are expressly subject 
+to the terms and conditions of the Altera Program License 
+Subscription Agreement, Altera MegaCore Function License 
+Agreement, or other applicable license agreement, including, 
+without limitation, that your use is for the sole purpose of 
+programming logic devices manufactured by Altera and sold by 
+Altera or its authorized distributors.  Please refer to the 
+applicable agreement for further details.
+
+
+
++-------------------------------------------------------------------------+
+; TimeQuest Timing Analyzer Summary                                       ;
++--------------------+----------------------------------------------------+
+; Quartus II Version ; Version 13.1.0 Build 162 10/23/2013 SJ Web Edition ;
+; Revision Name      ; mux_alu                                            ;
+; Device Family      ; Cyclone III                                        ;
+; Device Name        ; EP3C16F484C6                                       ;
+; Timing Models      ; Final                                              ;
+; Delay Model        ; Combined                                           ;
+; Rise/Fall Delays   ; Enabled                                            ;
++--------------------+----------------------------------------------------+
+
+
+Parallel compilation was disabled, but you have multiple processors available. Enable parallel compilation to reduce compilation time.
++-------------------------------------+
+; Parallel Compilation                ;
++----------------------------+--------+
+; Processors                 ; Number ;
++----------------------------+--------+
+; Number detected on machine ; 4      ;
+; Maximum allowed            ; 1      ;
++----------------------------+--------+
+
+
+----------
+; Clocks ;
+----------
+No clocks to report.
+
+
+--------------------------------------
+; Slow 1200mV 85C Model Fmax Summary ;
+--------------------------------------
+No paths to report.
+
+
+----------------------------------
+; Timing Closure Recommendations ;
+----------------------------------
+HTML report is unavailable in plain text report export.
+
+
+---------------------------------------
+; Slow 1200mV 85C Model Setup Summary ;
+---------------------------------------
+No paths to report.
+
+
+--------------------------------------
+; Slow 1200mV 85C Model Hold Summary ;
+--------------------------------------
+No paths to report.
+
+
+------------------------------------------
+; Slow 1200mV 85C Model Recovery Summary ;
+------------------------------------------
+No paths to report.
+
+
+-----------------------------------------
+; Slow 1200mV 85C Model Removal Summary ;
+-----------------------------------------
+No paths to report.
+
+
+-----------------------------------------------------
+; Slow 1200mV 85C Model Minimum Pulse Width Summary ;
+-----------------------------------------------------
+No paths to report.
+
+
++------------------------------------------------------------+
+; Propagation Delay                                          ;
++--------------+-------------+-------+-------+-------+-------+
+; Input Port   ; Output Port ; RR    ; RF    ; FR    ; FF    ;
++--------------+-------------+-------+-------+-------+-------+
+; resta_ext[0] ; ext_out[0]  ; 6.839 ;       ;       ; 7.161 ;
+; resta_ext[1] ; ext_out[1]  ; 6.202 ;       ;       ; 6.560 ;
+; resta_ext[2] ; ext_out[2]  ; 7.464 ;       ;       ; 7.851 ;
+; resta_ext[3] ; ext_out[3]  ; 6.701 ;       ;       ; 7.137 ;
+; resta_ext[4] ; ext_out[4]  ; 7.085 ;       ;       ; 7.493 ;
+; resta_ext[5] ; ext_out[5]  ; 6.907 ;       ;       ; 7.237 ;
+; resta_ext[6] ; ext_out[6]  ; 6.765 ;       ;       ; 7.149 ;
+; resta_ext[7] ; ext_out[7]  ; 6.766 ;       ;       ; 7.208 ;
+; resta_ext[8] ; ext_out[8]  ; 6.381 ;       ;       ; 6.706 ;
+; sel_alu[0]   ; ext_out[0]  ; 6.481 ;       ;       ; 6.788 ;
+; sel_alu[0]   ; ext_out[1]  ; 6.381 ;       ;       ; 6.773 ;
+; sel_alu[0]   ; ext_out[2]  ; 7.394 ;       ;       ; 7.803 ;
+; sel_alu[0]   ; ext_out[3]  ; 6.920 ;       ;       ; 7.395 ;
+; sel_alu[0]   ; ext_out[4]  ; 6.843 ;       ;       ; 7.248 ;
+; sel_alu[0]   ; ext_out[5]  ; 6.658 ;       ;       ; 7.006 ;
+; sel_alu[0]   ; ext_out[6]  ; 6.759 ;       ;       ; 7.190 ;
+; sel_alu[0]   ; ext_out[7]  ; 6.727 ;       ;       ; 7.154 ;
+; sel_alu[0]   ; ext_out[8]  ; 6.309 ;       ;       ; 6.683 ;
+; sel_alu[1]   ; ext_out[0]  ; 7.261 ; 7.188 ; 7.688 ; 7.540 ;
+; sel_alu[1]   ; ext_out[1]  ; 6.879 ; 6.809 ; 7.283 ; 7.225 ;
+; sel_alu[1]   ; ext_out[2]  ; 7.834 ; 7.910 ; 8.312 ; 8.252 ;
+; sel_alu[1]   ; ext_out[3]  ; 7.414 ; 7.423 ; 7.818 ; 7.839 ;
+; sel_alu[1]   ; ext_out[4]  ; 7.462 ; 7.408 ; 7.829 ; 7.840 ;
+; sel_alu[1]   ; ext_out[5]  ; 7.277 ; 7.168 ; 7.649 ; 7.605 ;
+; sel_alu[1]   ; ext_out[6]  ; 7.352 ; 7.412 ; 7.812 ; 7.720 ;
+; sel_alu[1]   ; ext_out[7]  ; 7.349 ; 7.315 ; 7.718 ; 7.749 ;
+; sel_alu[1]   ; ext_out[8]  ; 6.904 ; 6.907 ; 7.362 ; 7.213 ;
+; suma_ext[0]  ; ext_out[0]  ; 6.730 ;       ;       ; 7.043 ;
+; suma_ext[1]  ; ext_out[1]  ; 6.326 ;       ;       ; 6.643 ;
+; suma_ext[2]  ; ext_out[2]  ; 7.174 ;       ;       ; 7.583 ;
+; suma_ext[3]  ; ext_out[3]  ; 6.774 ;       ;       ; 7.154 ;
+; suma_ext[4]  ; ext_out[4]  ; 6.847 ;       ;       ; 7.213 ;
+; suma_ext[5]  ; ext_out[5]  ; 6.695 ;       ;       ; 6.963 ;
+; suma_ext[6]  ; ext_out[6]  ; 6.772 ;       ;       ; 7.174 ;
+; suma_ext[7]  ; ext_out[7]  ; 6.731 ;       ;       ; 7.108 ;
+; suma_ext[8]  ; ext_out[8]  ; 6.531 ;       ;       ; 6.849 ;
++--------------+-------------+-------+-------+-------+-------+
+
+
++------------------------------------------------------------+
+; Minimum Propagation Delay                                  ;
++--------------+-------------+-------+-------+-------+-------+
+; Input Port   ; Output Port ; RR    ; RF    ; FR    ; FF    ;
++--------------+-------------+-------+-------+-------+-------+
+; resta_ext[0] ; ext_out[0]  ; 6.667 ;       ;       ; 6.982 ;
+; resta_ext[1] ; ext_out[1]  ; 6.054 ;       ;       ; 6.404 ;
+; resta_ext[2] ; ext_out[2]  ; 7.275 ;       ;       ; 7.653 ;
+; resta_ext[3] ; ext_out[3]  ; 6.539 ;       ;       ; 6.965 ;
+; resta_ext[4] ; ext_out[4]  ; 6.866 ;       ;       ; 7.261 ;
+; resta_ext[5] ; ext_out[5]  ; 6.700 ;       ;       ; 7.018 ;
+; resta_ext[6] ; ext_out[6]  ; 6.603 ;       ;       ; 6.978 ;
+; resta_ext[7] ; ext_out[7]  ; 6.566 ;       ;       ; 6.995 ;
+; resta_ext[8] ; ext_out[8]  ; 6.229 ;       ;       ; 6.546 ;
+; sel_alu[0]   ; ext_out[0]  ; 6.323 ;       ;       ; 6.623 ;
+; sel_alu[0]   ; ext_out[1]  ; 6.191 ;       ;       ; 6.545 ;
+; sel_alu[0]   ; ext_out[2]  ; 7.154 ;       ;       ; 7.568 ;
+; sel_alu[0]   ; ext_out[3]  ; 6.715 ;       ;       ; 7.151 ;
+; sel_alu[0]   ; ext_out[4]  ; 6.669 ;       ;       ; 7.064 ;
+; sel_alu[0]   ; ext_out[5]  ; 6.491 ;       ;       ; 6.832 ;
+; sel_alu[0]   ; ext_out[6]  ; 6.594 ;       ;       ; 7.016 ;
+; sel_alu[0]   ; ext_out[7]  ; 6.563 ;       ;       ; 6.981 ;
+; sel_alu[0]   ; ext_out[8]  ; 6.156 ;       ;       ; 6.521 ;
+; sel_alu[1]   ; ext_out[0]  ; 7.077 ; 7.006 ; 7.494 ; 7.350 ;
+; sel_alu[1]   ; ext_out[1]  ; 6.713 ; 6.643 ; 7.106 ; 7.047 ;
+; sel_alu[1]   ; ext_out[2]  ; 7.635 ; 7.707 ; 8.099 ; 8.040 ;
+; sel_alu[1]   ; ext_out[3]  ; 7.233 ; 7.241 ; 7.626 ; 7.645 ;
+; sel_alu[1]   ; ext_out[4]  ; 7.272 ; 7.217 ; 7.631 ; 7.638 ;
+; sel_alu[1]   ; ext_out[5]  ; 7.094 ; 6.987 ; 7.457 ; 7.412 ;
+; sel_alu[1]   ; ext_out[6]  ; 7.172 ; 7.230 ; 7.619 ; 7.530 ;
+; sel_alu[1]   ; ext_out[7]  ; 7.170 ; 7.136 ; 7.530 ; 7.558 ;
+; sel_alu[1]   ; ext_out[8]  ; 6.735 ; 6.736 ; 7.181 ; 7.035 ;
+; suma_ext[0]  ; ext_out[0]  ; 6.561 ;       ;       ; 6.863 ;
+; suma_ext[1]  ; ext_out[1]  ; 6.175 ;       ;       ; 6.485 ;
+; suma_ext[2]  ; ext_out[2]  ; 6.993 ;       ;       ; 7.393 ;
+; suma_ext[3]  ; ext_out[3]  ; 6.617 ;       ;       ; 6.985 ;
+; suma_ext[4]  ; ext_out[4]  ; 6.675 ;       ;       ; 7.031 ;
+; suma_ext[5]  ; ext_out[5]  ; 6.534 ;       ;       ; 6.794 ;
+; suma_ext[6]  ; ext_out[6]  ; 6.572 ;       ;       ; 6.964 ;
+; suma_ext[7]  ; ext_out[7]  ; 6.570 ;       ;       ; 6.937 ;
+; suma_ext[8]  ; ext_out[8]  ; 6.339 ;       ;       ; 6.646 ;
++--------------+-------------+-------+-------+-------+-------+
+
+
+----------------------------------------------
+; Slow 1200mV 85C Model Metastability Report ;
+----------------------------------------------
+No synchronizer chains to report.
+
+
+-------------------------------------
+; Slow 1200mV 0C Model Fmax Summary ;
+-------------------------------------
+No paths to report.
+
+
+--------------------------------------
+; Slow 1200mV 0C Model Setup Summary ;
+--------------------------------------
+No paths to report.
+
+
+-------------------------------------
+; Slow 1200mV 0C Model Hold Summary ;
+-------------------------------------
+No paths to report.
+
+
+-----------------------------------------
+; Slow 1200mV 0C Model Recovery Summary ;
+-----------------------------------------
+No paths to report.
+
+
+----------------------------------------
+; Slow 1200mV 0C Model Removal Summary ;
+----------------------------------------
+No paths to report.
+
+
+----------------------------------------------------
+; Slow 1200mV 0C Model Minimum Pulse Width Summary ;
+----------------------------------------------------
+No paths to report.
+
+
++------------------------------------------------------------+
+; Propagation Delay                                          ;
++--------------+-------------+-------+-------+-------+-------+
+; Input Port   ; Output Port ; RR    ; RF    ; FR    ; FF    ;
++--------------+-------------+-------+-------+-------+-------+
+; resta_ext[0] ; ext_out[0]  ; 6.359 ;       ;       ; 6.582 ;
+; resta_ext[1] ; ext_out[1]  ; 5.761 ;       ;       ; 6.032 ;
+; resta_ext[2] ; ext_out[2]  ; 6.957 ;       ;       ; 7.211 ;
+; resta_ext[3] ; ext_out[3]  ; 6.237 ;       ;       ; 6.564 ;
+; resta_ext[4] ; ext_out[4]  ; 6.566 ;       ;       ; 6.862 ;
+; resta_ext[5] ; ext_out[5]  ; 6.422 ;       ;       ; 6.636 ;
+; resta_ext[6] ; ext_out[6]  ; 6.296 ;       ;       ; 6.591 ;
+; resta_ext[7] ; ext_out[7]  ; 6.279 ;       ;       ; 6.624 ;
+; resta_ext[8] ; ext_out[8]  ; 5.933 ;       ;       ; 6.164 ;
+; sel_alu[0]   ; ext_out[0]  ; 6.022 ;       ;       ; 6.237 ;
+; sel_alu[0]   ; ext_out[1]  ; 5.898 ;       ;       ; 6.215 ;
+; sel_alu[0]   ; ext_out[2]  ; 6.856 ;       ;       ; 7.160 ;
+; sel_alu[0]   ; ext_out[3]  ; 6.411 ;       ;       ; 6.787 ;
+; sel_alu[0]   ; ext_out[4]  ; 6.334 ;       ;       ; 6.647 ;
+; sel_alu[0]   ; ext_out[5]  ; 6.167 ;       ;       ; 6.437 ;
+; sel_alu[0]   ; ext_out[6]  ; 6.266 ;       ;       ; 6.622 ;
+; sel_alu[0]   ; ext_out[7]  ; 6.238 ;       ;       ; 6.577 ;
+; sel_alu[0]   ; ext_out[8]  ; 5.837 ;       ;       ; 6.138 ;
+; sel_alu[1]   ; ext_out[0]  ; 6.730 ; 6.619 ; 7.099 ; 6.929 ;
+; sel_alu[1]   ; ext_out[1]  ; 6.366 ; 6.277 ; 6.716 ; 6.642 ;
+; sel_alu[1]   ; ext_out[2]  ; 7.270 ; 7.285 ; 7.690 ; 7.579 ;
+; sel_alu[1]   ; ext_out[3]  ; 6.878 ; 6.846 ; 7.228 ; 7.211 ;
+; sel_alu[1]   ; ext_out[4]  ; 6.911 ; 6.820 ; 7.232 ; 7.194 ;
+; sel_alu[1]   ; ext_out[5]  ; 6.742 ; 6.607 ; 7.068 ; 6.986 ;
+; sel_alu[1]   ; ext_out[6]  ; 6.822 ; 6.854 ; 7.223 ; 7.119 ;
+; sel_alu[1]   ; ext_out[7]  ; 6.816 ; 6.752 ; 7.140 ; 7.129 ;
+; sel_alu[1]   ; ext_out[8]  ; 6.394 ; 6.371 ; 6.794 ; 6.635 ;
+; suma_ext[0]  ; ext_out[0]  ; 6.246 ;       ;       ; 6.462 ;
+; suma_ext[1]  ; ext_out[1]  ; 5.869 ;       ;       ; 6.104 ;
+; suma_ext[2]  ; ext_out[2]  ; 6.674 ;       ;       ; 6.969 ;
+; suma_ext[3]  ; ext_out[3]  ; 6.311 ;       ;       ; 6.581 ;
+; suma_ext[4]  ; ext_out[4]  ; 6.361 ;       ;       ; 6.610 ;
+; suma_ext[5]  ; ext_out[5]  ; 6.233 ;       ;       ; 6.395 ;
+; suma_ext[6]  ; ext_out[6]  ; 6.290 ;       ;       ; 6.608 ;
+; suma_ext[7]  ; ext_out[7]  ; 6.266 ;       ;       ; 6.536 ;
+; suma_ext[8]  ; ext_out[8]  ; 6.063 ;       ;       ; 6.287 ;
++--------------+-------------+-------+-------+-------+-------+
+
+
++------------------------------------------------------------+
+; Minimum Propagation Delay                                  ;
++--------------+-------------+-------+-------+-------+-------+
+; Input Port   ; Output Port ; RR    ; RF    ; FR    ; FF    ;
++--------------+-------------+-------+-------+-------+-------+
+; resta_ext[0] ; ext_out[0]  ; 6.211 ;       ;       ; 6.429 ;
+; resta_ext[1] ; ext_out[1]  ; 5.634 ;       ;       ; 5.899 ;
+; resta_ext[2] ; ext_out[2]  ; 6.792 ;       ;       ; 7.042 ;
+; resta_ext[3] ; ext_out[3]  ; 6.098 ;       ;       ; 6.418 ;
+; resta_ext[4] ; ext_out[4]  ; 6.377 ;       ;       ; 6.661 ;
+; resta_ext[5] ; ext_out[5]  ; 6.244 ;       ;       ; 6.448 ;
+; resta_ext[6] ; ext_out[6]  ; 6.155 ;       ;       ; 6.446 ;
+; resta_ext[7] ; ext_out[7]  ; 6.107 ;       ;       ; 6.440 ;
+; resta_ext[8] ; ext_out[8]  ; 5.803 ;       ;       ; 6.030 ;
+; sel_alu[0]   ; ext_out[0]  ; 5.887 ;       ;       ; 6.098 ;
+; sel_alu[0]   ; ext_out[1]  ; 5.736 ;       ;       ; 6.017 ;
+; sel_alu[0]   ; ext_out[2]  ; 6.645 ;       ;       ; 6.956 ;
+; sel_alu[0]   ; ext_out[3]  ; 6.237 ;       ;       ; 6.576 ;
+; sel_alu[0]   ; ext_out[4]  ; 6.185 ;       ;       ; 6.490 ;
+; sel_alu[0]   ; ext_out[5]  ; 6.025 ;       ;       ; 6.290 ;
+; sel_alu[0]   ; ext_out[6]  ; 6.124 ;       ;       ; 6.473 ;
+; sel_alu[0]   ; ext_out[7]  ; 6.098 ;       ;       ; 6.430 ;
+; sel_alu[0]   ; ext_out[8]  ; 5.708 ;       ;       ; 6.001 ;
+; sel_alu[1]   ; ext_out[0]  ; 6.572 ; 6.464 ; 6.932 ; 6.766 ;
+; sel_alu[1]   ; ext_out[1]  ; 6.223 ; 6.135 ; 6.563 ; 6.490 ;
+; sel_alu[1]   ; ext_out[2]  ; 7.097 ; 7.110 ; 7.504 ; 7.396 ;
+; sel_alu[1]   ; ext_out[3]  ; 6.723 ; 6.691 ; 7.064 ; 7.047 ;
+; sel_alu[1]   ; ext_out[4]  ; 6.747 ; 6.657 ; 7.060 ; 7.022 ;
+; sel_alu[1]   ; ext_out[5]  ; 6.585 ; 6.453 ; 6.903 ; 6.823 ;
+; sel_alu[1]   ; ext_out[6]  ; 6.665 ; 6.696 ; 7.055 ; 6.955 ;
+; sel_alu[1]   ; ext_out[7]  ; 6.661 ; 6.599 ; 6.976 ; 6.966 ;
+; sel_alu[1]   ; ext_out[8]  ; 6.250 ; 6.226 ; 6.638 ; 6.483 ;
+; suma_ext[0]  ; ext_out[0]  ; 6.101 ;       ;       ; 6.309 ;
+; suma_ext[1]  ; ext_out[1]  ; 5.740 ;       ;       ; 5.971 ;
+; suma_ext[2]  ; ext_out[2]  ; 6.517 ;       ;       ; 6.806 ;
+; suma_ext[3]  ; ext_out[3]  ; 6.175 ;       ;       ; 6.439 ;
+; suma_ext[4]  ; ext_out[4]  ; 6.213 ;       ;       ; 6.457 ;
+; suma_ext[5]  ; ext_out[5]  ; 6.093 ;       ;       ; 6.253 ;
+; suma_ext[6]  ; ext_out[6]  ; 6.117 ;       ;       ; 6.427 ;
+; suma_ext[7]  ; ext_out[7]  ; 6.127 ;       ;       ; 6.393 ;
+; suma_ext[8]  ; ext_out[8]  ; 5.897 ;       ;       ; 6.113 ;
++--------------+-------------+-------+-------+-------+-------+
+
+
+---------------------------------------------
+; Slow 1200mV 0C Model Metastability Report ;
+---------------------------------------------
+No synchronizer chains to report.
+
+
+--------------------------------------
+; Fast 1200mV 0C Model Setup Summary ;
+--------------------------------------
+No paths to report.
+
+
+-------------------------------------
+; Fast 1200mV 0C Model Hold Summary ;
+-------------------------------------
+No paths to report.
+
+
+-----------------------------------------
+; Fast 1200mV 0C Model Recovery Summary ;
+-----------------------------------------
+No paths to report.
+
+
+----------------------------------------
+; Fast 1200mV 0C Model Removal Summary ;
+----------------------------------------
+No paths to report.
+
+
+----------------------------------------------------
+; Fast 1200mV 0C Model Minimum Pulse Width Summary ;
+----------------------------------------------------
+No paths to report.
+
+
++------------------------------------------------------------+
+; Propagation Delay                                          ;
++--------------+-------------+-------+-------+-------+-------+
+; Input Port   ; Output Port ; RR    ; RF    ; FR    ; FF    ;
++--------------+-------------+-------+-------+-------+-------+
+; resta_ext[0] ; ext_out[0]  ; 3.984 ;       ;       ; 4.588 ;
+; resta_ext[1] ; ext_out[1]  ; 3.637 ;       ;       ; 4.222 ;
+; resta_ext[2] ; ext_out[2]  ; 4.410 ;       ;       ; 5.059 ;
+; resta_ext[3] ; ext_out[3]  ; 4.004 ;       ;       ; 4.608 ;
+; resta_ext[4] ; ext_out[4]  ; 4.116 ;       ;       ; 4.777 ;
+; resta_ext[5] ; ext_out[5]  ; 3.999 ;       ;       ; 4.608 ;
+; resta_ext[6] ; ext_out[6]  ; 4.026 ;       ;       ; 4.631 ;
+; resta_ext[7] ; ext_out[7]  ; 4.016 ;       ;       ; 4.637 ;
+; resta_ext[8] ; ext_out[8]  ; 3.746 ;       ;       ; 4.330 ;
+; sel_alu[0]   ; ext_out[0]  ; 3.776 ;       ;       ; 4.361 ;
+; sel_alu[0]   ; ext_out[1]  ; 3.736 ;       ;       ; 4.345 ;
+; sel_alu[0]   ; ext_out[2]  ; 4.352 ;       ;       ; 5.007 ;
+; sel_alu[0]   ; ext_out[3]  ; 4.142 ;       ;       ; 4.777 ;
+; sel_alu[0]   ; ext_out[4]  ; 3.995 ;       ;       ; 4.650 ;
+; sel_alu[0]   ; ext_out[5]  ; 3.883 ;       ;       ; 4.501 ;
+; sel_alu[0]   ; ext_out[6]  ; 4.021 ;       ;       ; 4.652 ;
+; sel_alu[0]   ; ext_out[7]  ; 3.996 ;       ;       ; 4.620 ;
+; sel_alu[0]   ; ext_out[8]  ; 3.694 ;       ;       ; 4.303 ;
+; sel_alu[1]   ; ext_out[0]  ; 4.213 ; 4.248 ; 4.832 ; 4.821 ;
+; sel_alu[1]   ; ext_out[1]  ; 4.015 ; 4.023 ; 4.620 ; 4.634 ;
+; sel_alu[1]   ; ext_out[2]  ; 4.601 ; 4.723 ; 5.247 ; 5.289 ;
+; sel_alu[1]   ; ext_out[3]  ; 4.419 ; 4.446 ; 5.024 ; 5.057 ;
+; sel_alu[1]   ; ext_out[4]  ; 4.346 ; 4.394 ; 4.928 ; 5.015 ;
+; sel_alu[1]   ; ext_out[5]  ; 4.236 ; 4.249 ; 4.818 ; 4.870 ;
+; sel_alu[1]   ; ext_out[6]  ; 4.358 ; 4.433 ; 4.997 ; 4.979 ;
+; sel_alu[1]   ; ext_out[7]  ; 4.351 ; 4.369 ; 4.932 ; 4.989 ;
+; sel_alu[1]   ; ext_out[8]  ; 4.031 ; 4.084 ; 4.670 ; 4.630 ;
+; suma_ext[0]  ; ext_out[0]  ; 3.912 ;       ;       ; 4.505 ;
+; suma_ext[1]  ; ext_out[1]  ; 3.699 ;       ;       ; 4.285 ;
+; suma_ext[2]  ; ext_out[2]  ; 4.233 ;       ;       ; 4.872 ;
+; suma_ext[3]  ; ext_out[3]  ; 4.026 ;       ;       ; 4.611 ;
+; suma_ext[4]  ; ext_out[4]  ; 3.996 ;       ;       ; 4.622 ;
+; suma_ext[5]  ; ext_out[5]  ; 3.887 ;       ;       ; 4.472 ;
+; suma_ext[6]  ; ext_out[6]  ; 4.026 ;       ;       ; 4.629 ;
+; suma_ext[7]  ; ext_out[7]  ; 4.002 ;       ;       ; 4.602 ;
+; suma_ext[8]  ; ext_out[8]  ; 3.788 ;       ;       ; 4.365 ;
++--------------+-------------+-------+-------+-------+-------+
+
+
++------------------------------------------------------------+
+; Minimum Propagation Delay                                  ;
++--------------+-------------+-------+-------+-------+-------+
+; Input Port   ; Output Port ; RR    ; RF    ; FR    ; FF    ;
++--------------+-------------+-------+-------+-------+-------+
+; resta_ext[0] ; ext_out[0]  ; 3.890 ;       ;       ; 4.485 ;
+; resta_ext[1] ; ext_out[1]  ; 3.556 ;       ;       ; 4.132 ;
+; resta_ext[2] ; ext_out[2]  ; 4.305 ;       ;       ; 4.943 ;
+; resta_ext[3] ; ext_out[3]  ; 3.915 ;       ;       ; 4.510 ;
+; resta_ext[4] ; ext_out[4]  ; 3.995 ;       ;       ; 4.645 ;
+; resta_ext[5] ; ext_out[5]  ; 3.881 ;       ;       ; 4.484 ;
+; resta_ext[6] ; ext_out[6]  ; 3.935 ;       ;       ; 4.530 ;
+; resta_ext[7] ; ext_out[7]  ; 3.904 ;       ;       ; 4.516 ;
+; resta_ext[8] ; ext_out[8]  ; 3.661 ;       ;       ; 4.237 ;
+; sel_alu[0]   ; ext_out[0]  ; 3.689 ;       ;       ; 4.267 ;
+; sel_alu[0]   ; ext_out[1]  ; 3.630 ;       ;       ; 4.215 ;
+; sel_alu[0]   ; ext_out[2]  ; 4.220 ;       ;       ; 4.870 ;
+; sel_alu[0]   ; ext_out[3]  ; 4.028 ;       ;       ; 4.638 ;
+; sel_alu[0]   ; ext_out[4]  ; 3.900 ;       ;       ; 4.543 ;
+; sel_alu[0]   ; ext_out[5]  ; 3.793 ;       ;       ; 4.400 ;
+; sel_alu[0]   ; ext_out[6]  ; 3.930 ;       ;       ; 4.549 ;
+; sel_alu[0]   ; ext_out[7]  ; 3.906 ;       ;       ; 4.520 ;
+; sel_alu[0]   ; ext_out[8]  ; 3.610 ;       ;       ; 4.209 ;
+; sel_alu[1]   ; ext_out[0]  ; 4.110 ; 4.143 ; 4.721 ; 4.710 ;
+; sel_alu[1]   ; ext_out[1]  ; 3.919 ; 3.925 ; 4.517 ; 4.529 ;
+; sel_alu[1]   ; ext_out[2]  ; 4.488 ; 4.603 ; 5.124 ; 5.164 ;
+; sel_alu[1]   ; ext_out[3]  ; 4.315 ; 4.340 ; 4.913 ; 4.944 ;
+; sel_alu[1]   ; ext_out[4]  ; 4.237 ; 4.282 ; 4.813 ; 4.896 ;
+; sel_alu[1]   ; ext_out[5]  ; 4.132 ; 4.144 ; 4.707 ; 4.757 ;
+; sel_alu[1]   ; ext_out[6]  ; 4.255 ; 4.324 ; 4.884 ; 4.866 ;
+; sel_alu[1]   ; ext_out[7]  ; 4.248 ; 4.265 ; 4.822 ; 4.877 ;
+; sel_alu[1]   ; ext_out[8]  ; 3.935 ; 3.984 ; 4.564 ; 4.526 ;
+; suma_ext[0]  ; ext_out[0]  ; 3.820 ;       ;       ; 4.403 ;
+; suma_ext[1]  ; ext_out[1]  ; 3.615 ;       ;       ; 4.192 ;
+; suma_ext[2]  ; ext_out[2]  ; 4.135 ;       ;       ; 4.762 ;
+; suma_ext[3]  ; ext_out[3]  ; 3.935 ;       ;       ; 4.513 ;
+; suma_ext[4]  ; ext_out[4]  ; 3.900 ;       ;       ; 4.517 ;
+; suma_ext[5]  ; ext_out[5]  ; 3.794 ;       ;       ; 4.373 ;
+; suma_ext[6]  ; ext_out[6]  ; 3.914 ;       ;       ; 4.506 ;
+; suma_ext[7]  ; ext_out[7]  ; 3.911 ;       ;       ; 4.503 ;
+; suma_ext[8]  ; ext_out[8]  ; 3.677 ;       ;       ; 4.248 ;
++--------------+-------------+-------+-------+-------+-------+
+
+
+---------------------------------------------
+; Fast 1200mV 0C Model Metastability Report ;
+---------------------------------------------
+No synchronizer chains to report.
+
+
++----------------------------------------------------------------------------+
+; Multicorner Timing Analysis Summary                                        ;
++------------------+-------+------+----------+---------+---------------------+
+; Clock            ; Setup ; Hold ; Recovery ; Removal ; Minimum Pulse Width ;
++------------------+-------+------+----------+---------+---------------------+
+; Worst-case Slack ; N/A   ; N/A  ; N/A      ; N/A     ; N/A                 ;
+; Design-wide TNS  ; 0.0   ; 0.0  ; 0.0      ; 0.0     ; 0.0                 ;
++------------------+-------+------+----------+---------+---------------------+
+
+
++------------------------------------------------------------+
+; Propagation Delay                                          ;
++--------------+-------------+-------+-------+-------+-------+
+; Input Port   ; Output Port ; RR    ; RF    ; FR    ; FF    ;
++--------------+-------------+-------+-------+-------+-------+
+; resta_ext[0] ; ext_out[0]  ; 6.839 ;       ;       ; 7.161 ;
+; resta_ext[1] ; ext_out[1]  ; 6.202 ;       ;       ; 6.560 ;
+; resta_ext[2] ; ext_out[2]  ; 7.464 ;       ;       ; 7.851 ;
+; resta_ext[3] ; ext_out[3]  ; 6.701 ;       ;       ; 7.137 ;
+; resta_ext[4] ; ext_out[4]  ; 7.085 ;       ;       ; 7.493 ;
+; resta_ext[5] ; ext_out[5]  ; 6.907 ;       ;       ; 7.237 ;
+; resta_ext[6] ; ext_out[6]  ; 6.765 ;       ;       ; 7.149 ;
+; resta_ext[7] ; ext_out[7]  ; 6.766 ;       ;       ; 7.208 ;
+; resta_ext[8] ; ext_out[8]  ; 6.381 ;       ;       ; 6.706 ;
+; sel_alu[0]   ; ext_out[0]  ; 6.481 ;       ;       ; 6.788 ;
+; sel_alu[0]   ; ext_out[1]  ; 6.381 ;       ;       ; 6.773 ;
+; sel_alu[0]   ; ext_out[2]  ; 7.394 ;       ;       ; 7.803 ;
+; sel_alu[0]   ; ext_out[3]  ; 6.920 ;       ;       ; 7.395 ;
+; sel_alu[0]   ; ext_out[4]  ; 6.843 ;       ;       ; 7.248 ;
+; sel_alu[0]   ; ext_out[5]  ; 6.658 ;       ;       ; 7.006 ;
+; sel_alu[0]   ; ext_out[6]  ; 6.759 ;       ;       ; 7.190 ;
+; sel_alu[0]   ; ext_out[7]  ; 6.727 ;       ;       ; 7.154 ;
+; sel_alu[0]   ; ext_out[8]  ; 6.309 ;       ;       ; 6.683 ;
+; sel_alu[1]   ; ext_out[0]  ; 7.261 ; 7.188 ; 7.688 ; 7.540 ;
+; sel_alu[1]   ; ext_out[1]  ; 6.879 ; 6.809 ; 7.283 ; 7.225 ;
+; sel_alu[1]   ; ext_out[2]  ; 7.834 ; 7.910 ; 8.312 ; 8.252 ;
+; sel_alu[1]   ; ext_out[3]  ; 7.414 ; 7.423 ; 7.818 ; 7.839 ;
+; sel_alu[1]   ; ext_out[4]  ; 7.462 ; 7.408 ; 7.829 ; 7.840 ;
+; sel_alu[1]   ; ext_out[5]  ; 7.277 ; 7.168 ; 7.649 ; 7.605 ;
+; sel_alu[1]   ; ext_out[6]  ; 7.352 ; 7.412 ; 7.812 ; 7.720 ;
+; sel_alu[1]   ; ext_out[7]  ; 7.349 ; 7.315 ; 7.718 ; 7.749 ;
+; sel_alu[1]   ; ext_out[8]  ; 6.904 ; 6.907 ; 7.362 ; 7.213 ;
+; suma_ext[0]  ; ext_out[0]  ; 6.730 ;       ;       ; 7.043 ;
+; suma_ext[1]  ; ext_out[1]  ; 6.326 ;       ;       ; 6.643 ;
+; suma_ext[2]  ; ext_out[2]  ; 7.174 ;       ;       ; 7.583 ;
+; suma_ext[3]  ; ext_out[3]  ; 6.774 ;       ;       ; 7.154 ;
+; suma_ext[4]  ; ext_out[4]  ; 6.847 ;       ;       ; 7.213 ;
+; suma_ext[5]  ; ext_out[5]  ; 6.695 ;       ;       ; 6.963 ;
+; suma_ext[6]  ; ext_out[6]  ; 6.772 ;       ;       ; 7.174 ;
+; suma_ext[7]  ; ext_out[7]  ; 6.731 ;       ;       ; 7.108 ;
+; suma_ext[8]  ; ext_out[8]  ; 6.531 ;       ;       ; 6.849 ;
++--------------+-------------+-------+-------+-------+-------+
+
+
++------------------------------------------------------------+
+; Minimum Propagation Delay                                  ;
++--------------+-------------+-------+-------+-------+-------+
+; Input Port   ; Output Port ; RR    ; RF    ; FR    ; FF    ;
++--------------+-------------+-------+-------+-------+-------+
+; resta_ext[0] ; ext_out[0]  ; 3.890 ;       ;       ; 4.485 ;
+; resta_ext[1] ; ext_out[1]  ; 3.556 ;       ;       ; 4.132 ;
+; resta_ext[2] ; ext_out[2]  ; 4.305 ;       ;       ; 4.943 ;
+; resta_ext[3] ; ext_out[3]  ; 3.915 ;       ;       ; 4.510 ;
+; resta_ext[4] ; ext_out[4]  ; 3.995 ;       ;       ; 4.645 ;
+; resta_ext[5] ; ext_out[5]  ; 3.881 ;       ;       ; 4.484 ;
+; resta_ext[6] ; ext_out[6]  ; 3.935 ;       ;       ; 4.530 ;
+; resta_ext[7] ; ext_out[7]  ; 3.904 ;       ;       ; 4.516 ;
+; resta_ext[8] ; ext_out[8]  ; 3.661 ;       ;       ; 4.237 ;
+; sel_alu[0]   ; ext_out[0]  ; 3.689 ;       ;       ; 4.267 ;
+; sel_alu[0]   ; ext_out[1]  ; 3.630 ;       ;       ; 4.215 ;
+; sel_alu[0]   ; ext_out[2]  ; 4.220 ;       ;       ; 4.870 ;
+; sel_alu[0]   ; ext_out[3]  ; 4.028 ;       ;       ; 4.638 ;
+; sel_alu[0]   ; ext_out[4]  ; 3.900 ;       ;       ; 4.543 ;
+; sel_alu[0]   ; ext_out[5]  ; 3.793 ;       ;       ; 4.400 ;
+; sel_alu[0]   ; ext_out[6]  ; 3.930 ;       ;       ; 4.549 ;
+; sel_alu[0]   ; ext_out[7]  ; 3.906 ;       ;       ; 4.520 ;
+; sel_alu[0]   ; ext_out[8]  ; 3.610 ;       ;       ; 4.209 ;
+; sel_alu[1]   ; ext_out[0]  ; 4.110 ; 4.143 ; 4.721 ; 4.710 ;
+; sel_alu[1]   ; ext_out[1]  ; 3.919 ; 3.925 ; 4.517 ; 4.529 ;
+; sel_alu[1]   ; ext_out[2]  ; 4.488 ; 4.603 ; 5.124 ; 5.164 ;
+; sel_alu[1]   ; ext_out[3]  ; 4.315 ; 4.340 ; 4.913 ; 4.944 ;
+; sel_alu[1]   ; ext_out[4]  ; 4.237 ; 4.282 ; 4.813 ; 4.896 ;
+; sel_alu[1]   ; ext_out[5]  ; 4.132 ; 4.144 ; 4.707 ; 4.757 ;
+; sel_alu[1]   ; ext_out[6]  ; 4.255 ; 4.324 ; 4.884 ; 4.866 ;
+; sel_alu[1]   ; ext_out[7]  ; 4.248 ; 4.265 ; 4.822 ; 4.877 ;
+; sel_alu[1]   ; ext_out[8]  ; 3.935 ; 3.984 ; 4.564 ; 4.526 ;
+; suma_ext[0]  ; ext_out[0]  ; 3.820 ;       ;       ; 4.403 ;
+; suma_ext[1]  ; ext_out[1]  ; 3.615 ;       ;       ; 4.192 ;
+; suma_ext[2]  ; ext_out[2]  ; 4.135 ;       ;       ; 4.762 ;
+; suma_ext[3]  ; ext_out[3]  ; 3.935 ;       ;       ; 4.513 ;
+; suma_ext[4]  ; ext_out[4]  ; 3.900 ;       ;       ; 4.517 ;
+; suma_ext[5]  ; ext_out[5]  ; 3.794 ;       ;       ; 4.373 ;
+; suma_ext[6]  ; ext_out[6]  ; 3.914 ;       ;       ; 4.506 ;
+; suma_ext[7]  ; ext_out[7]  ; 3.911 ;       ;       ; 4.503 ;
+; suma_ext[8]  ; ext_out[8]  ; 3.677 ;       ;       ; 4.248 ;
++--------------+-------------+-------+-------+-------+-------+
+
+
++------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+; Board Trace Model Assignments                                                                                                                                                                                                                                                                                                                                                                                    ;
++---------------+--------------+-------------------+-------------------------+-------------------------+---------------+---------------------+----------------+------------------+--------+------------------+------------------------+------------------------+--------------+---------------+-----------------+-------+---------------------+--------------------+---------------+-----------------+-------------+
+; Pin           ; I/O Standard ; Near Tline Length ; Near Tline L per Length ; Near Tline C per Length ; Near Series R ; Near Differential R ; Near Pull-up R ; Near Pull-down R ; Near C ; Far Tline Length ; Far Tline L per Length ; Far Tline C per Length ; Far Series R ; Far Pull-up R ; Far Pull-down R ; Far C ; Termination Voltage ; Far Differential R ; EBD File Name ; EBD Signal Name ; EBD Far-end ;
++---------------+--------------+-------------------+-------------------------+-------------------------+---------------+---------------------+----------------+------------------+--------+------------------+------------------------+------------------------+--------------+---------------+-----------------+-------+---------------------+--------------------+---------------+-----------------+-------------+
+; ext_out[0]    ; 2.5 V        ; 0 in              ; 0 H/in                  ; 0 F/in                  ; short         ; -                   ; open           ; open             ; open   ; 0 in             ; 0 H/in                 ; 0 F/in                 ; short        ; open          ; open            ; open  ; 0 V                 ; -                  ; n/a           ; n/a             ; n/a         ;
+; ext_out[1]    ; 2.5 V        ; 0 in              ; 0 H/in                  ; 0 F/in                  ; short         ; -                   ; open           ; open             ; open   ; 0 in             ; 0 H/in                 ; 0 F/in                 ; short        ; open          ; open            ; open  ; 0 V                 ; -                  ; n/a           ; n/a             ; n/a         ;
+; ext_out[2]    ; 2.5 V        ; 0 in              ; 0 H/in                  ; 0 F/in                  ; short         ; -                   ; open           ; open             ; open   ; 0 in             ; 0 H/in                 ; 0 F/in                 ; short        ; open          ; open            ; open  ; 0 V                 ; -                  ; n/a           ; n/a             ; n/a         ;
+; ext_out[3]    ; 2.5 V        ; 0 in              ; 0 H/in                  ; 0 F/in                  ; short         ; -                   ; open           ; open             ; open   ; 0 in             ; 0 H/in                 ; 0 F/in                 ; short        ; open          ; open            ; open  ; 0 V                 ; -                  ; n/a           ; n/a             ; n/a         ;
+; ext_out[4]    ; 2.5 V        ; 0 in              ; 0 H/in                  ; 0 F/in                  ; short         ; -                   ; open           ; open             ; open   ; 0 in             ; 0 H/in                 ; 0 F/in                 ; short        ; open          ; open            ; open  ; 0 V                 ; -                  ; n/a           ; n/a             ; n/a         ;
+; ext_out[5]    ; 2.5 V        ; 0 in              ; 0 H/in                  ; 0 F/in                  ; short         ; -                   ; open           ; open             ; open   ; 0 in             ; 0 H/in                 ; 0 F/in                 ; short        ; open          ; open            ; open  ; 0 V                 ; -                  ; n/a           ; n/a             ; n/a         ;
+; ext_out[6]    ; 2.5 V        ; 0 in              ; 0 H/in                  ; 0 F/in                  ; short         ; -                   ; open           ; open             ; open   ; 0 in             ; 0 H/in                 ; 0 F/in                 ; short        ; open          ; open            ; open  ; 0 V                 ; -                  ; n/a           ; n/a             ; n/a         ;
+; ext_out[7]    ; 2.5 V        ; 0 in              ; 0 H/in                  ; 0 F/in                  ; short         ; -                   ; open           ; open             ; open   ; 0 in             ; 0 H/in                 ; 0 F/in                 ; short        ; open          ; open            ; open  ; 0 V                 ; -                  ; n/a           ; n/a             ; n/a         ;
+; ext_out[8]    ; 2.5 V        ; 0 in              ; 0 H/in                  ; 0 F/in                  ; short         ; -                   ; open           ; open             ; open   ; 0 in             ; 0 H/in                 ; 0 F/in                 ; short        ; open          ; open            ; open  ; 0 V                 ; -                  ; n/a           ; n/a             ; n/a         ;
+; ~ALTERA_DCLK~ ; 2.5 V        ; 0 in              ; 0 H/in                  ; 0 F/in                  ; short         ; -                   ; open           ; open             ; open   ; 0 in             ; 0 H/in                 ; 0 F/in                 ; short        ; open          ; open            ; open  ; 0 V                 ; -                  ; n/a           ; n/a             ; n/a         ;
+; ~ALTERA_nCEO~ ; 2.5 V        ; 0 in              ; 0 H/in                  ; 0 F/in                  ; short         ; -                   ; open           ; open             ; open   ; 0 in             ; 0 H/in                 ; 0 F/in                 ; short        ; open          ; open            ; open  ; 0 V                 ; -                  ; n/a           ; n/a             ; n/a         ;
++---------------+--------------+-------------------+-------------------------+-------------------------+---------------+---------------------+----------------+------------------+--------+------------------+------------------------+------------------------+--------------+---------------+-----------------+-------+---------------------+--------------------+---------------+-----------------+-------------+
+
+
++----------------------------------------------------------------------------+
+; Input Transition Times                                                     ;
++-------------------------+--------------+-----------------+-----------------+
+; Pin                     ; I/O Standard ; 10-90 Rise Time ; 90-10 Fall Time ;
++-------------------------+--------------+-----------------+-----------------+
+; sel_alu[0]              ; 2.5 V        ; 2000 ps         ; 2000 ps         ;
+; resta_ext[0]            ; 2.5 V        ; 2000 ps         ; 2000 ps         ;
+; suma_ext[0]             ; 2.5 V        ; 2000 ps         ; 2000 ps         ;
+; sel_alu[1]              ; 2.5 V        ; 2000 ps         ; 2000 ps         ;
+; resta_ext[1]            ; 2.5 V        ; 2000 ps         ; 2000 ps         ;
+; suma_ext[1]             ; 2.5 V        ; 2000 ps         ; 2000 ps         ;
+; resta_ext[2]            ; 2.5 V        ; 2000 ps         ; 2000 ps         ;
+; suma_ext[2]             ; 2.5 V        ; 2000 ps         ; 2000 ps         ;
+; resta_ext[3]            ; 2.5 V        ; 2000 ps         ; 2000 ps         ;
+; suma_ext[3]             ; 2.5 V        ; 2000 ps         ; 2000 ps         ;
+; resta_ext[4]            ; 2.5 V        ; 2000 ps         ; 2000 ps         ;
+; suma_ext[4]             ; 2.5 V        ; 2000 ps         ; 2000 ps         ;
+; resta_ext[5]            ; 2.5 V        ; 2000 ps         ; 2000 ps         ;
+; suma_ext[5]             ; 2.5 V        ; 2000 ps         ; 2000 ps         ;
+; resta_ext[6]            ; 2.5 V        ; 2000 ps         ; 2000 ps         ;
+; suma_ext[6]             ; 2.5 V        ; 2000 ps         ; 2000 ps         ;
+; resta_ext[7]            ; 2.5 V        ; 2000 ps         ; 2000 ps         ;
+; suma_ext[7]             ; 2.5 V        ; 2000 ps         ; 2000 ps         ;
+; resta_ext[8]            ; 2.5 V        ; 2000 ps         ; 2000 ps         ;
+; suma_ext[8]             ; 2.5 V        ; 2000 ps         ; 2000 ps         ;
+; ~ALTERA_ASDO_DATA1~     ; 2.5 V        ; 2000 ps         ; 2000 ps         ;
+; ~ALTERA_FLASH_nCE_nCSO~ ; 2.5 V        ; 2000 ps         ; 2000 ps         ;
+; ~ALTERA_DATA0~          ; 2.5 V        ; 2000 ps         ; 2000 ps         ;
++-------------------------+--------------+-----------------+-----------------+
+
+
++--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+; Slow Corner Signal Integrity Metrics                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                       ;
++---------------+--------------+---------------------+---------------------+------------------------------+------------------------------+---------------------+---------------------+--------------------------------------+--------------------------------------+-----------------------------+-----------------------------+----------------------------+----------------------------+-----------------------------+-----------------------------+--------------------+--------------------+-------------------------------------+-------------------------------------+----------------------------+----------------------------+---------------------------+---------------------------+
+; Pin           ; I/O Standard ; Board Delay on Rise ; Board Delay on Fall ; Steady State Voh at FPGA Pin ; Steady State Vol at FPGA Pin ; Voh Max at FPGA Pin ; Vol Min at FPGA Pin ; Ringback Voltage on Rise at FPGA Pin ; Ringback Voltage on Fall at FPGA Pin ; 10-90 Rise Time at FPGA Pin ; 90-10 Fall Time at FPGA Pin ; Monotonic Rise at FPGA Pin ; Monotonic Fall at FPGA Pin ; Steady State Voh at Far-end ; Steady State Vol at Far-end ; Voh Max at Far-end ; Vol Min at Far-end ; Ringback Voltage on Rise at Far-end ; Ringback Voltage on Fall at Far-end ; 10-90 Rise Time at Far-end ; 90-10 Fall Time at Far-end ; Monotonic Rise at Far-end ; Monotonic Fall at Far-end ;
++---------------+--------------+---------------------+---------------------+------------------------------+------------------------------+---------------------+---------------------+--------------------------------------+--------------------------------------+-----------------------------+-----------------------------+----------------------------+----------------------------+-----------------------------+-----------------------------+--------------------+--------------------+-------------------------------------+-------------------------------------+----------------------------+----------------------------+---------------------------+---------------------------+
+; ext_out[0]    ; 2.5 V        ; 0 s                 ; 0 s                 ; 2.32 V                       ; 1.08e-06 V                   ; 2.36 V              ; -0.0113 V           ; 0.122 V                              ; 0.022 V                              ; 4.5e-10 s                   ; 4.45e-10 s                  ; Yes                        ; Yes                        ; 2.32 V                      ; 1.08e-06 V                  ; 2.36 V             ; -0.0113 V          ; 0.122 V                             ; 0.022 V                             ; 4.5e-10 s                  ; 4.45e-10 s                 ; Yes                       ; Yes                       ;
+; ext_out[1]    ; 2.5 V        ; 0 s                 ; 0 s                 ; 2.32 V                       ; 1.08e-06 V                   ; 2.36 V              ; -0.0113 V           ; 0.122 V                              ; 0.022 V                              ; 4.5e-10 s                   ; 4.45e-10 s                  ; Yes                        ; Yes                        ; 2.32 V                      ; 1.08e-06 V                  ; 2.36 V             ; -0.0113 V          ; 0.122 V                             ; 0.022 V                             ; 4.5e-10 s                  ; 4.45e-10 s                 ; Yes                       ; Yes                       ;
+; ext_out[2]    ; 2.5 V        ; 0 s                 ; 0 s                 ; 2.32 V                       ; 7.25e-07 V                   ; 2.35 V              ; -0.0111 V           ; 0.113 V                              ; 0.035 V                              ; 7.76e-10 s                  ; 8.04e-10 s                  ; Yes                        ; Yes                        ; 2.32 V                      ; 7.25e-07 V                  ; 2.35 V             ; -0.0111 V          ; 0.113 V                             ; 0.035 V                             ; 7.76e-10 s                 ; 8.04e-10 s                 ; Yes                       ; Yes                       ;
+; ext_out[3]    ; 2.5 V        ; 0 s                 ; 0 s                 ; 2.32 V                       ; 7.25e-07 V                   ; 2.35 V              ; -0.0111 V           ; 0.113 V                              ; 0.035 V                              ; 7.76e-10 s                  ; 8.04e-10 s                  ; Yes                        ; Yes                        ; 2.32 V                      ; 7.25e-07 V                  ; 2.35 V             ; -0.0111 V          ; 0.113 V                             ; 0.035 V                             ; 7.76e-10 s                 ; 8.04e-10 s                 ; Yes                       ; Yes                       ;
+; ext_out[4]    ; 2.5 V        ; 0 s                 ; 0 s                 ; 2.32 V                       ; 1.08e-06 V                   ; 2.36 V              ; -0.0113 V           ; 0.122 V                              ; 0.022 V                              ; 4.5e-10 s                   ; 4.45e-10 s                  ; Yes                        ; Yes                        ; 2.32 V                      ; 1.08e-06 V                  ; 2.36 V             ; -0.0113 V          ; 0.122 V                             ; 0.022 V                             ; 4.5e-10 s                  ; 4.45e-10 s                 ; Yes                       ; Yes                       ;
+; ext_out[5]    ; 2.5 V        ; 0 s                 ; 0 s                 ; 2.32 V                       ; 1.08e-06 V                   ; 2.36 V              ; -0.0113 V           ; 0.122 V                              ; 0.022 V                              ; 4.5e-10 s                   ; 4.45e-10 s                  ; Yes                        ; Yes                        ; 2.32 V                      ; 1.08e-06 V                  ; 2.36 V             ; -0.0113 V          ; 0.122 V                             ; 0.022 V                             ; 4.5e-10 s                  ; 4.45e-10 s                 ; Yes                       ; Yes                       ;
+; ext_out[6]    ; 2.5 V        ; 0 s                 ; 0 s                 ; 2.32 V                       ; 7.25e-07 V                   ; 2.35 V              ; -0.0111 V           ; 0.113 V                              ; 0.035 V                              ; 7.76e-10 s                  ; 8.04e-10 s                  ; Yes                        ; Yes                        ; 2.32 V                      ; 7.25e-07 V                  ; 2.35 V             ; -0.0111 V          ; 0.113 V                             ; 0.035 V                             ; 7.76e-10 s                 ; 8.04e-10 s                 ; Yes                       ; Yes                       ;
+; ext_out[7]    ; 2.5 V        ; 0 s                 ; 0 s                 ; 2.32 V                       ; 7.25e-07 V                   ; 2.35 V              ; -0.0111 V           ; 0.113 V                              ; 0.035 V                              ; 7.76e-10 s                  ; 8.04e-10 s                  ; Yes                        ; Yes                        ; 2.32 V                      ; 7.25e-07 V                  ; 2.35 V             ; -0.0111 V          ; 0.113 V                             ; 0.035 V                             ; 7.76e-10 s                 ; 8.04e-10 s                 ; Yes                       ; Yes                       ;
+; ext_out[8]    ; 2.5 V        ; 0 s                 ; 0 s                 ; 2.32 V                       ; 1.08e-06 V                   ; 2.36 V              ; -0.0113 V           ; 0.122 V                              ; 0.022 V                              ; 4.5e-10 s                   ; 4.45e-10 s                  ; Yes                        ; Yes                        ; 2.32 V                      ; 1.08e-06 V                  ; 2.36 V             ; -0.0113 V          ; 0.122 V                             ; 0.022 V                             ; 4.5e-10 s                  ; 4.45e-10 s                 ; Yes                       ; Yes                       ;
+; ~ALTERA_DCLK~ ; 2.5 V        ; 0 s                 ; 0 s                 ; 2.32 V                       ; 5.68e-07 V                   ; 2.35 V              ; -0.0132 V           ; 0.2 V                                ; 0.027 V                              ; 5.26e-10 s                  ; 4.81e-10 s                  ; Yes                        ; Yes                        ; 2.32 V                      ; 5.68e-07 V                  ; 2.35 V             ; -0.0132 V          ; 0.2 V                               ; 0.027 V                             ; 5.26e-10 s                 ; 4.81e-10 s                 ; Yes                       ; Yes                       ;
+; ~ALTERA_nCEO~ ; 2.5 V        ; 0 s                 ; 0 s                 ; 2.32 V                       ; 9.36e-07 V                   ; 2.35 V              ; -0.00444 V          ; 0.18 V                               ; 0.019 V                              ; 7.23e-10 s                  ; 9.82e-10 s                  ; Yes                        ; Yes                        ; 2.32 V                      ; 9.36e-07 V                  ; 2.35 V             ; -0.00444 V         ; 0.18 V                              ; 0.019 V                             ; 7.23e-10 s                 ; 9.82e-10 s                 ; Yes                       ; Yes                       ;
++---------------+--------------+---------------------+---------------------+------------------------------+------------------------------+---------------------+---------------------+--------------------------------------+--------------------------------------+-----------------------------+-----------------------------+----------------------------+----------------------------+-----------------------------+-----------------------------+--------------------+--------------------+-------------------------------------+-------------------------------------+----------------------------+----------------------------+---------------------------+---------------------------+
+
+
++--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+; Fast Corner Signal Integrity Metrics                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                       ;
++---------------+--------------+---------------------+---------------------+------------------------------+------------------------------+---------------------+---------------------+--------------------------------------+--------------------------------------+-----------------------------+-----------------------------+----------------------------+----------------------------+-----------------------------+-----------------------------+--------------------+--------------------+-------------------------------------+-------------------------------------+----------------------------+----------------------------+---------------------------+---------------------------+
+; Pin           ; I/O Standard ; Board Delay on Rise ; Board Delay on Fall ; Steady State Voh at FPGA Pin ; Steady State Vol at FPGA Pin ; Voh Max at FPGA Pin ; Vol Min at FPGA Pin ; Ringback Voltage on Rise at FPGA Pin ; Ringback Voltage on Fall at FPGA Pin ; 10-90 Rise Time at FPGA Pin ; 90-10 Fall Time at FPGA Pin ; Monotonic Rise at FPGA Pin ; Monotonic Fall at FPGA Pin ; Steady State Voh at Far-end ; Steady State Vol at Far-end ; Voh Max at Far-end ; Vol Min at Far-end ; Ringback Voltage on Rise at Far-end ; Ringback Voltage on Fall at Far-end ; 10-90 Rise Time at Far-end ; 90-10 Fall Time at Far-end ; Monotonic Rise at Far-end ; Monotonic Fall at Far-end ;
++---------------+--------------+---------------------+---------------------+------------------------------+------------------------------+---------------------+---------------------+--------------------------------------+--------------------------------------+-----------------------------+-----------------------------+----------------------------+----------------------------+-----------------------------+-----------------------------+--------------------+--------------------+-------------------------------------+-------------------------------------+----------------------------+----------------------------+---------------------------+---------------------------+
+; ext_out[0]    ; 2.5 V        ; 0 s                 ; 0 s                 ; 2.62 V                       ; 4.11e-08 V                   ; 2.73 V              ; -0.0566 V           ; 0.191 V                              ; 0.12 V                               ; 2.69e-10 s                  ; 2.76e-10 s                  ; Yes                        ; Yes                        ; 2.62 V                      ; 4.11e-08 V                  ; 2.73 V             ; -0.0566 V          ; 0.191 V                             ; 0.12 V                              ; 2.69e-10 s                 ; 2.76e-10 s                 ; Yes                       ; Yes                       ;
+; ext_out[1]    ; 2.5 V        ; 0 s                 ; 0 s                 ; 2.62 V                       ; 4.11e-08 V                   ; 2.73 V              ; -0.0566 V           ; 0.191 V                              ; 0.12 V                               ; 2.69e-10 s                  ; 2.76e-10 s                  ; Yes                        ; Yes                        ; 2.62 V                      ; 4.11e-08 V                  ; 2.73 V             ; -0.0566 V          ; 0.191 V                             ; 0.12 V                              ; 2.69e-10 s                 ; 2.76e-10 s                 ; Yes                       ; Yes                       ;
+; ext_out[2]    ; 2.5 V        ; 0 s                 ; 0 s                 ; 2.62 V                       ; 2.78e-08 V                   ; 2.71 V              ; -0.0349 V           ; 0.253 V                              ; 0.069 V                              ; 4.96e-10 s                  ; 5.19e-10 s                  ; No                         ; Yes                        ; 2.62 V                      ; 2.78e-08 V                  ; 2.71 V             ; -0.0349 V          ; 0.253 V                             ; 0.069 V                             ; 4.96e-10 s                 ; 5.19e-10 s                 ; No                        ; Yes                       ;
+; ext_out[3]    ; 2.5 V        ; 0 s                 ; 0 s                 ; 2.62 V                       ; 2.78e-08 V                   ; 2.71 V              ; -0.0349 V           ; 0.253 V                              ; 0.069 V                              ; 4.96e-10 s                  ; 5.19e-10 s                  ; No                         ; Yes                        ; 2.62 V                      ; 2.78e-08 V                  ; 2.71 V             ; -0.0349 V          ; 0.253 V                             ; 0.069 V                             ; 4.96e-10 s                 ; 5.19e-10 s                 ; No                        ; Yes                       ;
+; ext_out[4]    ; 2.5 V        ; 0 s                 ; 0 s                 ; 2.62 V                       ; 4.11e-08 V                   ; 2.73 V              ; -0.0566 V           ; 0.191 V                              ; 0.12 V                               ; 2.69e-10 s                  ; 2.76e-10 s                  ; Yes                        ; Yes                        ; 2.62 V                      ; 4.11e-08 V                  ; 2.73 V             ; -0.0566 V          ; 0.191 V                             ; 0.12 V                              ; 2.69e-10 s                 ; 2.76e-10 s                 ; Yes                       ; Yes                       ;
+; ext_out[5]    ; 2.5 V        ; 0 s                 ; 0 s                 ; 2.62 V                       ; 4.11e-08 V                   ; 2.73 V              ; -0.0566 V           ; 0.191 V                              ; 0.12 V                               ; 2.69e-10 s                  ; 2.76e-10 s                  ; Yes                        ; Yes                        ; 2.62 V                      ; 4.11e-08 V                  ; 2.73 V             ; -0.0566 V          ; 0.191 V                             ; 0.12 V                              ; 2.69e-10 s                 ; 2.76e-10 s                 ; Yes                       ; Yes                       ;
+; ext_out[6]    ; 2.5 V        ; 0 s                 ; 0 s                 ; 2.62 V                       ; 2.78e-08 V                   ; 2.71 V              ; -0.0349 V           ; 0.253 V                              ; 0.069 V                              ; 4.96e-10 s                  ; 5.19e-10 s                  ; No                         ; Yes                        ; 2.62 V                      ; 2.78e-08 V                  ; 2.71 V             ; -0.0349 V          ; 0.253 V                             ; 0.069 V                             ; 4.96e-10 s                 ; 5.19e-10 s                 ; No                        ; Yes                       ;
+; ext_out[7]    ; 2.5 V        ; 0 s                 ; 0 s                 ; 2.62 V                       ; 2.78e-08 V                   ; 2.71 V              ; -0.0349 V           ; 0.253 V                              ; 0.069 V                              ; 4.96e-10 s                  ; 5.19e-10 s                  ; No                         ; Yes                        ; 2.62 V                      ; 2.78e-08 V                  ; 2.71 V             ; -0.0349 V          ; 0.253 V                             ; 0.069 V                             ; 4.96e-10 s                 ; 5.19e-10 s                 ; No                        ; Yes                       ;
+; ext_out[8]    ; 2.5 V        ; 0 s                 ; 0 s                 ; 2.62 V                       ; 4.11e-08 V                   ; 2.73 V              ; -0.0566 V           ; 0.191 V                              ; 0.12 V                               ; 2.69e-10 s                  ; 2.76e-10 s                  ; Yes                        ; Yes                        ; 2.62 V                      ; 4.11e-08 V                  ; 2.73 V             ; -0.0566 V          ; 0.191 V                             ; 0.12 V                              ; 2.69e-10 s                 ; 2.76e-10 s                 ; Yes                       ; Yes                       ;
+; ~ALTERA_DCLK~ ; 2.5 V        ; 0 s                 ; 0 s                 ; 2.62 V                       ; 2.22e-08 V                   ; 2.72 V              ; -0.0747 V           ; 0.28 V                               ; 0.169 V                              ; 3.1e-10 s                   ; 3.01e-10 s                  ; No                         ; Yes                        ; 2.62 V                      ; 2.22e-08 V                  ; 2.72 V             ; -0.0747 V          ; 0.28 V                              ; 0.169 V                             ; 3.1e-10 s                  ; 3.01e-10 s                 ; No                        ; Yes                       ;
+; ~ALTERA_nCEO~ ; 2.5 V        ; 0 s                 ; 0 s                 ; 2.62 V                       ; 3.53e-08 V                   ; 2.7 V               ; -0.0212 V           ; 0.204 V                              ; 0.049 V                              ; 4.85e-10 s                  ; 6.73e-10 s                  ; No                         ; Yes                        ; 2.62 V                      ; 3.53e-08 V                  ; 2.7 V              ; -0.0212 V          ; 0.204 V                             ; 0.049 V                             ; 4.85e-10 s                 ; 6.73e-10 s                 ; No                        ; Yes                       ;
++---------------+--------------+---------------------+---------------------+------------------------------+------------------------------+---------------------+---------------------+--------------------------------------+--------------------------------------+-----------------------------+-----------------------------+----------------------------+----------------------------+-----------------------------+-----------------------------+--------------------+--------------------+-------------------------------------+-------------------------------------+----------------------------+----------------------------+---------------------------+---------------------------+
+
+
+-------------------
+; Clock Transfers ;
+-------------------
+Nothing to report.
+
+
+---------------
+; Report TCCS ;
+---------------
+No dedicated SERDES Transmitter circuitry present in device or used in design
+
+
+---------------
+; Report RSKM ;
+---------------
+No non-DPA dedicated SERDES Receiver circuitry present in device or used in design
+
+
++------------------------------------------------+
+; Unconstrained Paths                            ;
++---------------------------------+-------+------+
+; Property                        ; Setup ; Hold ;
++---------------------------------+-------+------+
+; Illegal Clocks                  ; 0     ; 0    ;
+; Unconstrained Clocks            ; 0     ; 0    ;
+; Unconstrained Input Ports       ; 20    ; 20   ;
+; Unconstrained Input Port Paths  ; 36    ; 36   ;
+; Unconstrained Output Ports      ; 9     ; 9    ;
+; Unconstrained Output Port Paths ; 36    ; 36   ;
++---------------------------------+-------+------+
+
+
++------------------------------------+
+; TimeQuest Timing Analyzer Messages ;
++------------------------------------+
+Info: *******************************************************************
+Info: Running Quartus II 64-Bit TimeQuest Timing Analyzer
+    Info: Version 13.1.0 Build 162 10/23/2013 SJ Web Edition
+    Info: Processing started: Mon Dec 01 18:39:33 2025
+Info: Command: quartus_sta mux_alu -c mux_alu
+Info: qsta_default_script.tcl version: #1
+Warning (20028): Parallel compilation is not licensed and has been disabled
+Info (21077): Core supply voltage is 1.2V
+Info (21077): Low junction temperature is 0 degrees C
+Info (21077): High junction temperature is 85 degrees C
+Critical Warning (332012): Synopsys Design Constraints File file not found: 'mux_alu.sdc'. A Synopsys Design Constraints File is required by the TimeQuest Timing Analyzer to get proper timing constraints. Without it, the Compiler will not properly optimize the design.
+Info (332142): No user constrained base clocks found in the design. Calling "derive_clocks -period 1.0"
+Info (332096): The command derive_clocks did not find any clocks to derive.  No clocks were created or changed.
+Warning (332068): No clocks defined in design.
+Info (332143): No user constrained clock uncertainty found in the design. Calling "derive_clock_uncertainty"
+Info (332154): The derive_clock_uncertainty command did not apply clock uncertainty to any clock-to-clock transfers.
+Info: Found TIMEQUEST_REPORT_SCRIPT_INCLUDE_DEFAULT_ANALYSIS = ON
+Info (332159): No clocks to report
+Info: Analyzing Slow 1200mV 85C Model
+Info (332140): No fmax paths to report
+Info (332140): No Setup paths to report
+Info (332140): No Hold paths to report
+Info (332140): No Recovery paths to report
+Info (332140): No Removal paths to report
+Info (332140): No Minimum Pulse Width paths to report
+Info: Analyzing Slow 1200mV 0C Model
+Info (334003): Started post-fitting delay annotation
+Info (334004): Delay annotation completed successfully
+Info (332142): No user constrained base clocks found in the design. Calling "derive_clocks -period 1.0"
+Info (332096): The command derive_clocks did not find any clocks to derive.  No clocks were created or changed.
+Warning (332068): No clocks defined in design.
+Info (332154): The derive_clock_uncertainty command did not apply clock uncertainty to any clock-to-clock transfers.
+Info (332140): No fmax paths to report
+Info (332140): No Setup paths to report
+Info (332140): No Hold paths to report
+Info (332140): No Recovery paths to report
+Info (332140): No Removal paths to report
+Info (332140): No Minimum Pulse Width paths to report
+Info: Analyzing Fast 1200mV 0C Model
+Info (332142): No user constrained base clocks found in the design. Calling "derive_clocks -period 1.0"
+Info (332096): The command derive_clocks did not find any clocks to derive.  No clocks were created or changed.
+Warning (332068): No clocks defined in design.
+Info (332154): The derive_clock_uncertainty command did not apply clock uncertainty to any clock-to-clock transfers.
+Info (332140): No Setup paths to report
+Info (332140): No Hold paths to report
+Info (332140): No Recovery paths to report
+Info (332140): No Removal paths to report
+Info (332140): No Minimum Pulse Width paths to report
+Info (332102): Design is not fully constrained for setup requirements
+Info (332102): Design is not fully constrained for hold requirements
+Info: Quartus II 64-Bit TimeQuest Timing Analyzer was successful. 0 errors, 5 warnings
+    Info: Peak virtual memory: 4608 megabytes
+    Info: Processing ended: Mon Dec 01 18:39:34 2025
+    Info: Elapsed time: 00:00:01
+    Info: Total CPU time (on all processors): 00:00:01
+
+

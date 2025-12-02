@@ -1,0 +1,81 @@
+m255
+K3
+13
+cModel Technology
+Z0 dE:\FINAL\Memoria\test_mem\simulation\qsim
+vtest_mem
+Z1 !s100 IEBzmEFML6^m3PoUUJ@Mj0
+Z2 I<T>P<H_YMjN9?M<nmjHhE3
+Z3 V>4Jgl[EYkUH63_YnOokeA3
+Z4 dE:\FINAL\Memoria\test_mem\simulation\qsim
+Z5 w1764631302
+Z6 8test_mem.vo
+Z7 Ftest_mem.vo
+L0 31
+Z8 OV;L;10.1d;51
+r1
+31
+Z9 !s90 -work|work|test_mem.vo|
+Z10 o-work work -O0
+!i10b 1
+!s85 0
+Z11 !s108 1764631303.000000
+Z12 !s107 test_mem.vo|
+!s101 -O0
+vtest_mem_vlg_check_tst
+!i10b 1
+Z13 !s100 1WO5ZW_K]Cc?Z_50;Cg0;3
+Z14 IZ`Z6U0@S4ZzU7BMYef1PL3
+Z15 V<9JkG;j093JFd?J7J0dM:3
+R4
+Z16 w1764631300
+Z17 8Waveform.vwf.vt
+Z18 FWaveform.vwf.vt
+L0 69
+R8
+r1
+!s85 0
+31
+Z19 !s108 1764631303.452000
+Z20 !s107 Waveform.vwf.vt|
+Z21 !s90 -work|work|Waveform.vwf.vt|
+!s101 -O0
+R10
+vtest_mem_vlg_sample_tst
+!i10b 1
+Z22 !s100 Q=5UVTifnKnD]nWb2f>X@2
+Z23 IC_EQalAP1e>XPS1:c4J:@1
+Z24 VGlVhjLmc7zA^_H<G@gBD01
+R4
+R16
+R17
+R18
+L0 29
+R8
+r1
+!s85 0
+31
+R19
+R20
+R21
+!s101 -O0
+R10
+vtest_mem_vlg_vec_tst
+!i10b 1
+Z25 !s100 IbdogAeXB:YEkY_Oi<>591
+Z26 Iz=6Abd?3>M>LMUXLTEVmB1
+Z27 V4jkL[iVRV_ZY6XG:c<`j03
+R4
+R16
+R17
+R18
+Z28 L0 727
+R8
+r1
+!s85 0
+31
+R19
+R20
+R21
+!s101 -O0
+R10
